@@ -1,0 +1,14 @@
+name = "blacklens"
+version = "1.0.0"
+defaultTargets = ["PC3472"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "PC3472"
+srcDir = "submission"
+roots = ["PC3472"]
+globs = ["Base", "Upper", "Lower", "Roots", "Momentum", "Diamond", "Matrix", "Entries", "Signs", "Reduce", "Endpoint", "PC3472"]

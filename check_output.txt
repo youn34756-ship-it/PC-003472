@@ -1,0 +1,19 @@
+56a005855ea17e0b0958f73ec801ae140b0a1679
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Compiling Base
+Compiling Upper
+Compiling Lower
+Compiling Roots
+Compiling Momentum
+Compiling Diamond
+'Lens.diamond' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Matrix
+Compiling Entries
+Compiling Signs
+Compiling Reduce
+'Lens.Rod.spinBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Endpoint
+Compiling PC3472
+'Lens.pc3472' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking 12 project modules over 8 direct external imports
+Kernel replay passed for 253 declarations.
